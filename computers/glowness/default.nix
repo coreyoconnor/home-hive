@@ -24,7 +24,7 @@ with lib; {
 
     desktop = {
       enable = true;
-      use-unstable-mesa = true;
+      use-unstable-mesa = false;
     };
     developer-base.enable = true;
 

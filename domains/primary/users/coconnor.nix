@@ -28,6 +28,7 @@ with pkgs.lib; {
         "video"
         "wheel"
         "kdm"
+        "kvm"
         config.services.kubo.group
       ];
       home = "/home/coconnor";

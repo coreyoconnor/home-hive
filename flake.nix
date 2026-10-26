@@ -26,12 +26,12 @@
       url = "github:coreyoconnor/sway-gnome/main";
       inputs = {
         nixpkgs.follows = "nixpkgs";
-        nixpkgs-unstable.follows = "nixpkgs-unstable";
+        nixpkgs-unstable.follows = "nixpkgs";
       };
     };
     voxtype = {
       url = "github:peteonrails/voxtype/main";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     cpu-microcodes = {
@@ -46,12 +46,12 @@
 
     dms = {
       url = "github:AvengeMedia/DankMaterialShell";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     dank-greeter = {
       url = "github:AvengeMedia/dank-greeter";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     home-manager = {
