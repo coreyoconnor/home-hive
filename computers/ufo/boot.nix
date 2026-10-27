@@ -12,6 +12,10 @@
       initrd = {
         availableKernelModules = ["xhci_pci" "ahci" "nvme" "usbhid" "usb_storage" "sd_mod" "igb"];
         kernelModules = [];
+        # nixpkgs' zfs-import-* units order after systemd-ask-password-console but
+        # not after cryptsetup.target, so the root pool import races the LUKS
+        # passphrase prompt, exhausts its 60s wait and drops to emergency mode.
+        systemd.services.zfs-import-rpool.after = ["cryptsetup.target"];
         luks.devices = {
           # root pool
           "luks-rpool-nvme-CT2000P3PSSD8_2322E6DC4ADE-part2".device = "/dev/disk/by-id/nvme-CT2000P3PSSD8_2322E6DC4ADE-part2";
