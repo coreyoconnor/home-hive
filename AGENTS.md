@@ -44,7 +44,36 @@ To add a new machine to the hive:
 
 1.  Create a new directory in `computers/` for the machine.
 2.  Create a `default.nix` file in the new directory, importing the necessary modules and defining the machine-specific configuration.
-3.  Add the new machine to the `outputs.systems` map in `flake.nix`.
+3.  Add the new machine to the `systems` map passed to `nix_configs.lib.mkFlake` in `flake.nix`. The library generates `nixosConfigurations` and deploy-rs nodes.
+
+### Deployment and Validation
+
+Deployments use deploy-rs through `nix_configs`. Each system profile activates as `root`; the SSH user is separate and defaults to the local username unless overridden.
+
+For UFO, use a non-root SSH account with a working key and sudo password:
+
+```bash
+deploy .#ufo --ssh-user coconnor --interactive-sudo true
+# Equivalent wrapper usage:
+prod-apply ufo --ssh-user coconnor --interactive-sudo true
+```
+
+`dev-apply` uses development flake inputs; `prod-apply` uses the pinned inputs. The current wrappers pass `--skip-checks` and `--auto-rollback false`; do not assume they provide activation-failure rollback. Magic rollback is separate and enabled by deploy-rs by default. Verify wrapper behavior when updating `nix_configs`.
+
+Before changing authentication, verify non-root key access and a working account password, and keep a recovery session or console available. `sudo -k; sudo -v` does not verify the password while the running policy still permits passwordless sudo. Do not deploy or reboot without explicit user approval.
+
+Evaluate affected options and run `git diff --check` after changes. For example:
+
+```bash
+nix eval --offline --no-update-lock-file --json .#nixosConfigurations.ufo.config.services.openssh.settings
+nix eval --offline --no-update-lock-file --json .#nixosConfigurations.ufo.config.networking.firewall.allowedTCPPorts
+```
+
+Evaluation is not a build or proof of the deployed state. Report separately what was evaluated, built, and deployed. Preserve unrelated staged and unstaged edits.
+
+### Security and Network Constraints
+
+See ../SECURITY-NOTES.md
 
 ### Custom Modules
 

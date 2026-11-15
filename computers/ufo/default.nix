@@ -34,6 +34,14 @@ with lib; {
       };
     };
 
+    services.openssh.settings = {
+      PasswordAuthentication = false;
+      KbdInteractiveAuthentication = false;
+      PermitRootLogin = "no";
+    };
+
+    security.sudo.wheelNeedsPassword = mkForce true;
+
     services.hw-rand.enable = false;
 
     services.keybase.enable = true;

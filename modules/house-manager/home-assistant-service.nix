@@ -130,15 +130,6 @@ in {
       unit_system = "us_customary";
       auth_providers = [
         {
-          type = "trusted_networks";
-          trusted_networks = [
-            # lan network
-            "192.168.88.0/24"
-            "127.0.0.1"
-          ];
-          allow_bypass_login = false;
-        }
-        {
           type = "homeassistant";
         }
       ];

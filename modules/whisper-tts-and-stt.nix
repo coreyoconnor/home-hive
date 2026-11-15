@@ -16,7 +16,7 @@ with lib; {
   config = mkIf config.services.whisper-tts-and-stt.enable {
     virtualisation.oci-containers.containers = {
       whisper-stt = {
-        image = "rhasspy/wyoming-whisper:3.1.0";
+        image = "rhasspy/wyoming-whisper:3.8.1";
         cmd = ["--compute-type" "int8" "--model" "tiny-int8" "--language" "en"];
         extraOptions = ["--network=host"];
         autoStart = true;
@@ -30,7 +30,7 @@ with lib; {
 
       # https://github.com/rhasspy/wyoming-piper
       whisper-tts = {
-        image = "rhasspy/wyoming-piper:2.2.2";
+        image = "rhasspy/wyoming-piper:2.5.2";
         cmd = ["--voice" "en_US-lessac-medium"];
         extraOptions = ["--network=host"];
         autoStart = true;

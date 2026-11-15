@@ -17,17 +17,11 @@ in {
   };
 
   config = mkIf config.services.standard-sql-server.enable {
-    networking.firewall.allowedTCPPorts = [ 5432 ];
     services.postgresql = {
-      authentication = ''
-        host all all 192.168.88.0/24 trust
-        host all all 10.42.0.0/24 trust
-        host all all 168.254.0.0/16 trust
-      '';
       dataDir = "/var/lib/postgresql/16";
       enable = true;
-      enableTCPIP = true;
-      # listenAddresses = "192.168.88.4";
+      enableTCPIP = false;
+      settings.listen_addresses = mkForce "";
       enableJIT = true;
       ensureDatabases = ["hass"];
       ensureUsers = [
