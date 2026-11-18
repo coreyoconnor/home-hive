@@ -16,3 +16,4 @@ result-*
 .deploy-gc
 .direnv
 .gcroots
+tmp

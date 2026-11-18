@@ -52,6 +52,9 @@ with lib; {
     };
 
     services.house-manager.enable = true;
+    services.deeptutor.enable = true;
+
+    networking.firewall.interfaces.enp179s0.allowedTCPPorts = [3782];
 
     nix = {
       extraOptions = ''

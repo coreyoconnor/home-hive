@@ -22,6 +22,12 @@
       fsType = "vfat";
     };
 
+    fileSystems."/mnt/storage/deeptutor" = {
+      device = "storage/deeptutor";
+      fsType = "zfs";
+      depends = ["/"];
+    };
+
     fileSystems."/mnt/storage/media" = {
       device = "storage/media";
       fsType = "zfs";

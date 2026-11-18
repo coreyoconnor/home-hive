@@ -181,10 +181,10 @@ in {
     kleenex_pollenradar
     ha_gehome
     petlibro
+    pkgs.home-assistant-custom-components.uix
   ];
 
   customLovelaceModules = with pkgs.home-assistant-custom-lovelace-modules; [
-    card-mod
     apexcharts-card
     mini-graph-card
     lg-webos-remote-control

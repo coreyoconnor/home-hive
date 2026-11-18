@@ -12,6 +12,7 @@ with lib; {
     ./besu
     ./boot-banner.nix
     ./default-kernel.nix
+    ./deeptutor.nix
     ./desktop.nix
     ./developer-base.nix
     ./foreign-binary-emulation.nix

@@ -24,8 +24,8 @@ with lib; {
 
     services.avahi = {
       enable = true;
-      nssmdns4 = true;
-      nssmdns6 = true;
+      nssmdns4 = false;
+      nssmdns6 = false;
       publish = {
         enable = true;
         addresses = true;
@@ -34,5 +34,10 @@ with lib; {
         userServices = true;
       };
     };
+
+    # Keep the NSS library without Avahi's automatic NOTFOUND=return entry.
+    system.nssModules = [pkgs.nssmdns];
+    # Allow .local lookups to fall through to resolved, files, and dns.
+    system.nssDatabases.hosts = lib.mkOrder 100 [ "mdns_minimal" ];
   };
 }
