@@ -58,7 +58,6 @@ in {
     environment.systemPackages = with pkgs; [
       # android-translation-layer
       appimage-run
-      brave
       brightnessctl
       foot
       fuzzel # launcher
@@ -66,8 +65,7 @@ in {
       gnome-terminal
       nautilus
       gnomeExtensions.appindicator
-      grim # screjnshot functionality
-      keybase-gui
+      grim # screenshot functionality
       ispell
       mako # notification system developed by swaywm maintainer
       neovim-qt

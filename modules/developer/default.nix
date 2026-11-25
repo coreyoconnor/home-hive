@@ -9,6 +9,7 @@ with lib; let
 in {
   imports = [
     ./enable-profiling.nix
+    ./base-python3.nix
   ];
 
   config = mkIf cfg.enable {

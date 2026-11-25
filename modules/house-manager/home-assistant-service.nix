@@ -133,6 +133,11 @@ in {
           type = "homeassistant";
         }
       ];
+      auth_mfa_modules = [
+        {
+          type = "totp";
+        }
+      ];
 
       media_dirs = {
         cameras = "/var/lib/hass/arlo/media";
