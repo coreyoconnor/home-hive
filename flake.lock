@@ -416,11 +416,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1790996401,
-        "narHash": "sha256-f+kOxEmOUnQazVAmGg0i8hzwgd1kX/geY+k/Dpheye8=",
+        "lastModified": 1796054176,
+        "narHash": "sha256-x/SIRUpSU0EhjeubHPUexVVUCHiPXn2sgLF+W106x8M=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "db7d5e2332710f5abb088f6b5de927d7f9511b35",
+        "rev": "8427ce843886296bcba163ed3c6ed4368a676362",
         "type": "github"
       },
       "original": {
@@ -506,11 +506,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1795477173,
-        "narHash": "sha256-MZ0Vp91Q2Jaaxd2DafZ3qle6w5RAJb39VbynZQOL9p8=",
+        "lastModified": 1796254080,
+        "narHash": "sha256-9DYQrPV4SO3iIkwRc1/bbF/HBYSYFA0PUGXbkqfgCZI=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "b25594d191fbfc0c42b2f128817a07c9ad9d1347",
+        "rev": "478d40b155e2de77f747b8d8eb6eae6057916b0b",
         "type": "github"
       },
       "original": {
@@ -944,11 +944,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1790211105,
-        "narHash": "sha256-zw7Up84IdNv6p8Ae7VnBDuCC/smYHCpMB7C2aN1ZXyc=",
+        "lastModified": 1795872430,
+        "narHash": "sha256-fh6qCkJtOegzc/Nf1WyCxOxb0nYyc6f4MoTLHRnIvcg=",
         "owner": "peteonrails",
         "repo": "voxtype",
-        "rev": "b7792b0ecabb778b047b0e98703a7070803f0e8d",
+        "rev": "d36282f82eab3567bee019273b7363dfc526182c",
         "type": "github"
       },
       "original": {
