@@ -1,2 +1,22 @@
-ddb397fda8b255035d717e1d2b9170f57a8edfc7
+dd3cfcafd3168dacca0c76edcb40f60247041ade
 
+diff --git a/doc/release-notes/rl-2611.section.md b/doc/release-notes/rl-2611.section.md
+index 0d06257d12de..0562169b633e 100644
+--- a/doc/release-notes/rl-2611.section.md
++++ b/doc/release-notes/rl-2611.section.md
+@@ -1,4 +1,4 @@
+-# Nixpkgs 26.11 ("Zokor", 2026.11/??) {#sec-nixpkgs-release-26.11}
++# Nixpkgs 26.11 ("Zokor", 2026.12/03) {#sec-nixpkgs-release-26.11}
+ 
+ ## Highlights {#sec-nixpkgs-release-26.11-highlights}
+ 
+diff --git a/nixos/doc/manual/release-notes/rl-2611.section.md b/nixos/doc/manual/release-notes/rl-2611.section.md
+index bfdd7197dc54..8cb1acab9bf6 100644
+--- a/nixos/doc/manual/release-notes/rl-2611.section.md
++++ b/nixos/doc/manual/release-notes/rl-2611.section.md
+@@ -1,4 +1,4 @@
+-# Release 26.11 ("Zokor", 2026.11/??) {#sec-release-26.11}
++# Release 26.11 ("Zokor", 2026.12/03) {#sec-release-26.11}
+ 
+ ## Highlights {#sec-release-26.11-highlights}
+ 
