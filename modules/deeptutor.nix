@@ -14,6 +14,8 @@ with lib; {
       uid = 989;
       group = "deeptutor";
       home = "/var/lib/deeptutor";
+      # required for net tun access by podman
+      extraGroups = [ "users" ];
       linger = true;
       autoSubUidGidRange = true;
     };
@@ -38,7 +40,7 @@ with lib; {
     };
 
     virtualisation.oci-containers.containers.deeptutor = {
-      image = "ghcr.io/hkuds/deeptutor:1.7.3";
+      image = "ghcr.io/hkuds/deeptutor:1.7.5";
       serviceName = "deeptutor";
       podman.user = "deeptutor";
       user = "1000:1000";
@@ -52,6 +54,7 @@ with lib; {
         DEEPTUTOR_WORKSPACE_ALLOWED_ROOTS = "/workspace";
       };
       extraOptions = ["--userns=keep-id:uid=1000,gid=1000"];
+      devices = [ "/dev/net/tun:rw" ];
     };
 
     systemd.services.deeptutor.unitConfig.RequiresMountsFor = ["/mnt/storage/deeptutor"];

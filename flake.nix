@@ -3,7 +3,7 @@
 
   inputs = {
     nixpkgs.url = "github:coreyoconnor/nixpkgs/main";
-    nixpkgs-unstable.url = "github:NixOS/nixpkgs/master";
+    nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     nix_configs = {
       # I use `dev` branch but you should use `main`
@@ -31,7 +31,8 @@
     };
     voxtype = {
       url = "github:peteonrails/voxtype/main";
-      inputs.nixpkgs.follows = "nixpkgs";
+      # not updated to build with 26.11
+      # inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
     cpu-microcodes = {
@@ -55,7 +56,7 @@
     };
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
@@ -121,7 +122,7 @@
             prodRemote = "git@github.com:coreyoconnor/nixpkgs";
             prodBranch = "main";
             upstreamRemote = "https://github.com/NixOS/nixpkgs.git";
-            upstreamBranch = "nixos-26.05";
+            upstreamBranch = "nixos-26.11";
           };
         };
       };

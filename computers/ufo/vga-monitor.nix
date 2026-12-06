@@ -6,8 +6,8 @@
 }:
 with lib; {
   config = {
-    services.kmscon.extraConfig = ''
-      no-switchvt
-    '';
+    services.kmscon.config = {
+      no-switchvt = true;
+    };
   };
 }

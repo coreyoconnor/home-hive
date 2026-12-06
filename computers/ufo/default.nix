@@ -12,6 +12,7 @@ with lib; {
     ./filesystems.nix
     ./memory.nix
     ./network.nix
+    ./nix-serve.nix
     ./vga-monitor.nix
     nixos-hardware.nixosModules.supermicro
     nixos-hardware.nixosModules.common-cpu-intel
@@ -45,11 +46,6 @@ with lib; {
     services.hw-rand.enable = false;
 
     services.keybase.enable = true;
-
-    services.nix-serve = {
-      enable = true;
-      secretKeyFile = "/etc/nix/ufo-1.sec";
-    };
 
     services.house-manager.enable = true;
     services.deeptutor.enable = true;

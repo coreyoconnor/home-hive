@@ -19,7 +19,7 @@ in {
 
     environment.systemPackages = [
       voxtype.packages.${pkgs.stdenv.hostPlatform.system}.onnx-migraphx
-      voxtype.packages.${pkgs.stdenv.hostPlatform.system}.osd-gtk4
+      voxtype.packages.${pkgs.stdenv.hostPlatform.system}.osd-native
     ];
   };
 }

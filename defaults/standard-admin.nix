@@ -25,7 +25,6 @@ in {
       lm_sensors
       nvim-unstable
       pciutils
-      pcre
       ripgrep
       scrub
       tmux

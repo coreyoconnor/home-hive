@@ -155,10 +155,6 @@ in {
       '';
     };
 
-    systemd.user.extraConfig = ''
-      DefaultEnvironment="PATH=/run/current-system/sw/bin" _winesync=true
-    '';
-
     time.timeZone = null;
 
     xdg.mime.enable = true;

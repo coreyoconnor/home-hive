@@ -23,12 +23,6 @@ with lib; {
       Addresses.API = "192.168.88.4";
     };
 
-    services.nix-serve = {
-      listenSockets = [
-        "192.168.88.4:4999"
-      ];
-    };
-
     services.cloudflared = {
       enable = true;
       tunnels = {

@@ -19,12 +19,9 @@ in {
   config = mkIf cfg.enable {
     boot.binfmt.emulatedSystems = [
       "aarch64-linux"
-      "armv6l-linux"
-      "armv7l-linux"
       "riscv32-linux"
       "riscv64-linux"
-      "wasm32-wasi"
-      "wasm64-wasi"
+      "wasm64-wasip1"
     ];
   };
 }
