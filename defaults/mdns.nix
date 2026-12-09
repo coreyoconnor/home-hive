@@ -11,8 +11,6 @@ with lib; {
       settings.Resolve = {
         DNSSEC = true;
         DNSOverTLS = true;
-      };
-      settings.Resolve = {
         MulticastDNS = "no";
         LLMNR = "resolve";
       };
@@ -26,12 +24,12 @@ with lib; {
       enable = true;
       nssmdns4 = false;
       nssmdns6 = false;
-      publish = {
-        enable = true;
-        addresses = true;
-        domain = true;
-        workstation = true;
-        userServices = true;
+      settings.publish = {
+        "disable-publishing" = false;
+        "publish-addresses" = true;
+        "publish-domain" = true;
+        "publish-workstation" = true;
+        "disable-user-service-publishing" = false;
       };
     };
 

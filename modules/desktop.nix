@@ -67,7 +67,6 @@ in {
       gnomeExtensions.appindicator
       grim # screenshot functionality
       ispell
-      mako # notification system developed by swaywm maintainer
       neovim-qt
       nordpass
       clinfo
